@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GhostBox</title>
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#0f0f14;
+      font-family:Arial, sans-serif;
+      color:white;
+    }
+
+    .box{
+      width:350px;
+      background:#1a1a22;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 0 25px rgba(0,0,0,0.5);
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:20px;
+    }
+
+    input, textarea{
+      width:100%;
+      margin-top:10px;
+      padding:12px;
+      border:none;
+      border-radius:10px;
+      background:#2a2a35;
+      color:white;
+      font-size:15px;
+    }
+
+    textarea{
+      height:120px;
+      resize:none;
+    }
+
+    button{
+      width:100%;
+      margin-top:15px;
+      padding:12px;
+      border:none;
+      border-radius:10px;
+      background:#5865F2;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.2s;
+    }
+
+    button:hover{
+      transform:scale(1.03);
+      background:#4752c4;
+    }
+
+    .footer{
+      text-align:center;
+      margin-top:15px;
+      font-size:12px;
+      color:#888;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>📩 GhostBox</h1>
+
+    <form action="https://formspree.io/f/mgoqrodz" method="POST">
+
+      <input 
+        type="email" 
+        name="email" 
+        placeholder="Ton email"
+        required
+      >
+
+      <textarea 
+        name="message" 
+        placeholder="Écris ton message..."
+        required
+      ></textarea>
+
+      <button type="submit">
+        Envoyer
+      </button>
+
+    </form>
+
+    <div class="footer">
+      Messages anonymes 🌑
+    </div>
+  </div>
+
+</body>
+</html>
